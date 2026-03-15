@@ -1,0 +1,2 @@
+-keep class xyz.buzzster.unified.integrity.sdk.** { *; }
+-keep interface xyz.buzzster.unified.integrity.IUnifiedIntegrityManager { *; }
